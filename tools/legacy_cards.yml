@@ -5,19 +5,6 @@
 # search: 옛 카드 data-search 그대로. questions: articles/<slug>.html의 질문 요소 텍스트 그대로(오타 포함, 고치지 않음).
 #   원 글이 질문 출처에 단서를 달았으면 {text, note}로 쓰고 note에 원 글 문구를 그대로 옮긴다(홈 질문 상자 아래 표시).
 cards:
-  - slug: m0609-liquid-transport-team-skills
-    date: '2026-11-03'
-    category: Control
-    label: M0609 · 프로젝트·팀 역량
-    title: 'M0609 액체 운반 프로젝트: 학사·비전공자 팀 역량'
-    summary: 지원자 최소·원활 수준, 4인 팀 역할, 예상 기간, 실습 평가 과제, 슬로싱 억제 구현 범위.
-    tags:
-    - M0609
-    - Robot Control
-    - Team Skills
-    search: m0609 두산 협동로봇 액체 운반 트레이 슬로싱 sloshing 중력 보상 관절 토크 팀 프로젝트 학사 비전공자 Python ROS2 최소역량 필요지식 팀구성 지원자
-    questions:
-    - 학사지원자들, 이공계 비전공자들이 진행할 수 있을까 ㅋㅋ? 프로젝트 구현에 참가하게 될 지원자들의 최소 수준. 원활한 수준을 말해줘
   - slug: ros2-polymorphism-nodes-launch-yaml
     date: '2026-10-31'
     category: ROS 2
