@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 230" font-family="sans-serif">
+<text x="35.8" y="16" font-size="13" fill="#8b949e" text-anchor="middle">1</text>
+<text x="87.5" y="16" font-size="13" fill="#8b949e" text-anchor="middle">2</text>
+<text x="139.2" y="16" font-size="13" fill="#8b949e" text-anchor="middle">3</text>
+<text x="190.8" y="16" font-size="13" fill="#8b949e" text-anchor="middle">4</text>
+<text x="242.5" y="16" font-size="13" fill="#8b949e" text-anchor="middle">5</text>
+<text x="294.2" y="16" font-size="13" fill="#8b949e" text-anchor="middle">6</text>
+<text x="345.8" y="16" font-size="13" fill="#8b949e" text-anchor="middle">7</text>
+<text x="397.5" y="16" font-size="13" fill="#8b949e" text-anchor="middle">8</text>
+<text x="449.2" y="16" font-size="13" fill="#8b949e" text-anchor="middle">9</text>
+<text x="500.8" y="16" font-size="13" fill="#8b949e" text-anchor="middle">10</text>
+<text x="552.5" y="16" font-size="13" fill="#8b949e" text-anchor="middle">11</text>
+<text x="604.2" y="16" font-size="13" fill="#8b949e" text-anchor="middle">12</text>
+<text x="10" y="42" font-size="15" fill="#C9D1D9">환경 구축·기구 제작</text>
+<rect x="11.0" y="50" width="49.7" height="12" rx="2" fill="#5b84ad"/>
+<rect x="62.7" y="50" width="49.7" height="12" rx="2" fill="#5b84ad"/>
+<rect x="114.3" y="50" width="49.7" height="12" rx="2" fill="#5b84ad"/>
+<rect x="166.0" y="50" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="217.7" y="50" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="269.3" y="50" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="321.0" y="50" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="372.7" y="50" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="424.3" y="50" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="476.0" y="50" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="527.7" y="50" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="579.3" y="50" width="49.7" height="12" rx="2" fill="#30363d"/>
+<text x="10" y="92" font-size="15" fill="#C9D1D9">자세 제어·기본 운반</text>
+<rect x="11.0" y="100" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="62.7" y="100" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="114.3" y="100" width="49.7" height="12" rx="2" fill="#3a9393"/>
+<rect x="166.0" y="100" width="49.7" height="12" rx="2" fill="#3a9393"/>
+<rect x="217.7" y="100" width="49.7" height="12" rx="2" fill="#3a9393"/>
+<rect x="269.3" y="100" width="49.7" height="12" rx="2" fill="#3a9393"/>
+<rect x="321.0" y="100" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="372.7" y="100" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="424.3" y="100" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="476.0" y="100" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="527.7" y="100" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="579.3" y="100" width="49.7" height="12" rx="2" fill="#30363d"/>
+<text x="10" y="142" font-size="15" fill="#C9D1D9">슬로싱 관측·궤적 개선</text>
+<rect x="11.0" y="150" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="62.7" y="150" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="114.3" y="150" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="166.0" y="150" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="217.7" y="150" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="269.3" y="150" width="49.7" height="12" rx="2" fill="#b8874a"/>
+<rect x="321.0" y="150" width="49.7" height="12" rx="2" fill="#b8874a"/>
+<rect x="372.7" y="150" width="49.7" height="12" rx="2" fill="#b8874a"/>
+<rect x="424.3" y="150" width="49.7" height="12" rx="2" fill="#b8874a"/>
+<rect x="476.0" y="150" width="49.7" height="12" rx="2" fill="#b8874a"/>
+<rect x="527.7" y="150" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="579.3" y="150" width="49.7" height="12" rx="2" fill="#30363d"/>
+<text x="10" y="192" font-size="15" fill="#C9D1D9">통합 검증·결과 정리</text>
+<rect x="11.0" y="200" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="62.7" y="200" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="114.3" y="200" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="166.0" y="200" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="217.7" y="200" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="269.3" y="200" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="321.0" y="200" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="372.7" y="200" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="424.3" y="200" width="49.7" height="12" rx="2" fill="#30363d"/>
+<rect x="476.0" y="200" width="49.7" height="12" rx="2" fill="#7f72bd"/>
+<rect x="527.7" y="200" width="49.7" height="12" rx="2" fill="#7f72bd"/>
+<rect x="579.3" y="200" width="49.7" height="12" rx="2" fill="#7f72bd"/>
+</svg>
